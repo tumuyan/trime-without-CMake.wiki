@@ -11,3 +11,10 @@
 D/Event: <Event> getRimeEvent()	code=55, mask=0, name=comma	output key=44, meta=0
 D/Event: <Event> getRimeEvent()	code=55, mask=1073741824, name=comma	output key=44, meta=1073741824
 ```
+
+### 触发按键的滑动手势
+按键滑动有两次判定：  
+1. 滑动速度快或者距离远，超出阈值
+2. 抬起手指时兜底判定，距离远于阈值（我认为可能意义不大）
+筛选`mSwipeThreshold`，并下滑按键，可以看到前者的判定信息。  
+筛选`swipeDebug`可以看到更多的信息
